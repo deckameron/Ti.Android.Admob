@@ -21,7 +21,6 @@ import androidx.annotation.Nullable;
 
 import com.applovin.sdk.AppLovinPrivacySettings;
 import com.google.ads.mediation.inmobi.InMobiConsent;
-import com.inmobi.media.L;
 import com.inmobi.sdk.InMobiSdk;
 import com.google.android.libraries.ads.mobile.sdk.MobileAds;
 import com.google.android.libraries.ads.mobile.sdk.common.RequestConfiguration;
